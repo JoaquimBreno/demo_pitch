@@ -1,0 +1,8 @@
+# Dependências para extrair notas com crepe_notes (extract_notes.py)
+# Instale ANTES: pip install Cython  (para build do madmom)
+# Depois instale madmom sem isolamento: pip install --no-build-isolation madmom
+# Por fim instale crepe e crepe-notes (veja instruções abaixo se der erro).
+
+tensorflow>=2.0
+librosa>=0.7.2
+pretty-midi
